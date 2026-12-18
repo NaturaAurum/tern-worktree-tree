@@ -1,0 +1,12 @@
+schema = 1
+id = "worktree-tree"
+name = "Worktree Tree"
+version = "0.1.0"
+description = "Open Git checkouts as a herdrd-style worktree tree in the sidebar."
+icon = "tree"
+window = "window.luau"
+# ponytail: global sheet; [ui.side] styles did not reach the sidebar mount in Tern 0.9.60.
+styles = ["side.css"]
+
+[ui.side]
+entry = "side.luau"
